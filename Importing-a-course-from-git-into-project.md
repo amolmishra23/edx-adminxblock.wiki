@@ -1,5 +1,3 @@
-# Importing a course from git into project
-
 In short words importing a course means, importing it from git repository. Normal import and export from tar file into the course is already available in front-end of cms. But it lacks the feature to directly import and install a course from github. As of now this feature can only be done by executing a set of UNIX commands sequentially through the terminal. This particular feature in the XBlock adds the ability to do it, directly from front end, through the GitHub URL which is inputted by user!
 
 ## Description and Priority
