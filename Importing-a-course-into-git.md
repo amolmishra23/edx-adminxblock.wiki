@@ -14,5 +14,5 @@ It should be able to execute the git commands followed by the UNIX set of comman
 ## Exceptions Requirements
 It should generate an invalid URL exception, if the URL entered isn’t a valid git repo/git repo doesn’t contain a valid course that can be installed on the test/production server. Besides, if the course wasn’t been able to install for some reason that also should be shown on final page that the import of course failed. And most necessarily, we surely need internet connection on server for this feature to work well as expected. Without internet we wont be able to git clone. 
 
-##Activity diagram
+## Activity diagram
 ![Activity diagram for importing a course from GIT](https://github.com/amolmishra23/edx-adminxblock/blob/master/images/2_activity.jpg)
