@@ -1,5 +1,3 @@
-# AdminXBlock
-
 A system administrator, is a person who is responsible for the upkeep, configuration, and reliable operation of computer systems; especially multi-user computers, such as servers. The system administrator seeks to ensure that the uptime, performance, resources, and security of the entire system. To meet these needs, a system administrator may acquire, install, or upgrade computer components and software; provide routine automation; maintain security policies; troubleshoot; train or supervise staff, or offer technical support for projects. For all the above mentioned things, which is mostly performed through command line, pertaining to its complexities and thus cannot be done by all. The objective of the project is to create an XBlock which will perform all the tasks which a system administrator frequently performs in the lifecycle of the Open edX server and make the job of system administrator easy. 
 
 Operations currently supported by the XBlock:
