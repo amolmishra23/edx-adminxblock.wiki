@@ -9,3 +9,5 @@ Operations currently supported by the XBlock:
 - [Exporting a course](https://github.com/amolmishra23/edx-adminxblock/wiki/Exporting-a-course)
 - [Asset collections command](https://github.com/amolmishra23/edx-adminxblock/wiki/Asset-collections-command)
 - [Deleting a course](https://github.com/amolmishra23/edx-adminxblock/wiki/Deleting-a-course)
+
+For detailed project report please refer to the [link](https://github.com/amolmishra23/edx-adminxblock/wiki/Asset-collections-command)
