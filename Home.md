@@ -5,7 +5,7 @@ A system administrator, is a person who is responsible for the upkeep, configura
 Operations currently supported by the XBlock:
 - [Importing a course from github](https://github.com/amolmishra23/edx-adminxblock/wiki/Importing-a-course-from-git-into-project)
 - [Activating and deactivating a user](https://github.com/amolmishra23/edx-adminxblock/wiki/Activating-and-deactivating-a-user).
-- Generating certificate for all users/single user.
-- Exporting a course.
+- [Generating certificate for all users/single user](https://github.com/amolmishra23/edx-adminxblock/wiki/Generating-Certificate)
+- [Exporting a course]
 - Asset collections command.
 - Deleting a course.
